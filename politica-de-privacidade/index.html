@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#245bff">
+  <meta name="description" content="Política de Privacidade do aplicativo Ofertazz: quais dados coletamos, como usamos, com quem compartilhamos e como exercer seus direitos conforme a LGPD.">
+  <title>Política de Privacidade | Ofertazz</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--blue:#245bff;--blue-soft:#eef3ff;--ink:#12221e;--muted:#5d6b66;--green:#b6f7ce;--green-ink:#17894f;--line:#dde5e0;--paper:#f5f8f5;--font:'Manrope',Arial,sans-serif}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:96px}
+    body{margin:0;color:var(--ink);font:16px/1.75 var(--font);background:#fff}
+    a{color:var(--blue)}
+    a:focus-visible{outline:3px solid #ffb647;outline-offset:4px}
+    .wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+    .header{position:sticky;top:0;z-index:10;background:#ffffffee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+    .header .wrap{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .wordmark{font-size:28px;font-weight:800;line-height:1;color:var(--ink);text-decoration:none}
+    .wordmark span,.wordmark b{color:var(--blue)}
+    .back{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--ink);text-decoration:none;padding:10px 16px;border:1px solid var(--line);border-radius:6px;transition:border-color .2s,color .2s}
+    .back:hover{border-color:var(--blue);color:var(--blue)}
+    .hero{background:var(--blue);color:#fff;padding:72px 0 64px}
+    .eyebrow{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#bdceff;margin:0 0 16px}
+    .hero h1{font-size:clamp(36px,6vw,56px);line-height:1.1;font-weight:800;margin:0 0 20px}
+    .hero p{max-width:680px;color:#e3eaff;margin:0}
+    .meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .chip{font-size:12px;font-weight:700;background:#ffffff1f;border:1px solid #ffffff33;padding:6px 12px;border-radius:999px}
+    .layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:64px;padding:56px 0 88px}
+    .toc{position:sticky;top:100px;align-self:start;font-size:13px}
+    .toc strong{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+    .toc ol{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+    .toc a{display:block;padding:6px 0 6px 16px;margin-left:-2px;border-left:2px solid transparent;color:var(--muted);text-decoration:none;font-weight:600}
+    .toc a:hover{color:var(--blue);border-left-color:var(--blue)}
+    article{max-width:760px}
+    section{padding-bottom:36px;margin-bottom:36px;border-bottom:1px solid var(--line)}
+    section:last-child{border-bottom:0}
+    h2{font-size:24px;line-height:1.3;font-weight:800;margin:0 0 16px;display:flex;gap:12px;align-items:baseline}
+    h2 .n{font-size:13px;color:var(--blue);font-weight:800;min-width:26px}
+    h3{font-size:17px;margin:24px 0 8px}
+    p,li{color:#2c3a36}
+    ul{padding-left:20px}
+    li{margin-bottom:6px}
+    .summary{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:24px 28px;margin-bottom:40px}
+    .summary h2{font-size:18px;margin-bottom:12px}
+    .summary ul{margin:0}
+    .callout{background:var(--blue-soft);border-left:4px solid var(--blue);border-radius:6px;padding:16px 20px;margin:20px 0}
+    .callout p{margin:0}
+    .ok{background:#ecfaf2;border-left-color:var(--green-ink)}
+    table{width:100%;border-collapse:collapse;font-size:14px;margin:16px 0}
+    th,td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--line)}
+    th{background:var(--paper);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+    td:first-child{font-weight:700;width:34%}
+    .table-scroll{overflow-x:auto}
+    footer{border-top:1px solid var(--line);padding:32px 0;font-size:13px;color:var(--muted)}
+    footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+    footer .wordmark{font-size:22px}
+    @media (max-width:900px){.layout{grid-template-columns:1fr;gap:32px}.toc{position:static}.hero{padding:52px 0 44px}}
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    @media print{.header,.toc,.back{display:none}.hero{background:none;color:var(--ink);padding:0}.hero p,.eyebrow{color:var(--muted)}.chip{border-color:var(--line)}.layout{display:block}}
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="wrap">
+      <a class="wordmark" href="../" aria-label="Ofertazz, página inicial">oferta<span>zz</span><b aria-hidden="true">.</b></a>
+      <a class="back" href="../">&larr; Voltar ao site</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Transparência e LGPD</p>
+        <h1>Política de Privacidade</h1>
+        <p>Esta política explica, de forma clara, quais dados pessoais o aplicativo Ofertazz coleta, por que coleta, com quem compartilha e como você pode exercer seus direitos previstos na Lei Geral de Proteção de Dados (Lei nº 13.709/2018 – LGPD).</p>
+        <div class="meta">
+          <span class="chip">Última atualização: 4 de novembro de 2026</span>
+          <span class="chip">Versão 1.0</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap layout">
+      <nav class="toc" aria-label="Índice">
+        <strong>Nesta página</strong>
+        <ol>
+          <li><a href="#controlador">1. Quem somos</a></li>
+          <li><a href="#dados">2. Dados que coletamos</a></li>
+          <li><a href="#finalidades">3. Como usamos os dados</a></li>
+          <li><a href="#publico">4. O que fica visível</a></li>
+          <li><a href="#compartilhamento">5. Compartilhamento</a></li>
+          <li><a href="#internacional">6. Transferência internacional</a></li>
+          <li><a href="#seguranca">7. Segurança</a></li>
+          <li><a href="#retencao">8. Retenção</a></li>
+          <li><a href="#exclusao">9. Exclusão da conta</a></li>
+          <li><a href="#direitos">10. Seus direitos</a></li>
+          <li><a href="#permissoes">11. Permissões do celular</a></li>
+          <li><a href="#menores">12. Menores de idade</a></li>
+          <li><a href="#alteracoes">13. Alterações</a></li>
+          <li><a href="#contato">14. Contato e Encarregado</a></li>
+        </ol>
+      </nav>
+
+      <article>
+        <div class="summary">
+          <h2>Resumo em 30 segundos</h2>
+          <ul>
+            <li>Coletamos apenas o necessário para você usar o Ofertazz: dados de cadastro, o conteúdo que você publica e dados técnicos do app.</li>
+            <li>Localização, câmera e notificações só são usadas com a sua permissão. O app funciona sem localização.</li>
+            <li><strong>Não vendemos seus dados</strong> e não exibimos anúncios.</li>
+            <li>E-mail, CPF, telefone e endereço <strong>nunca</strong> aparecem para outros usuários.</li>
+            <li>Você pode apagar sua conta a qualquer momento pelo app ou pelo e-mail <a href="mailto:contato@avantelabs.com.br">contato@avantelabs.com.br</a>.</li>
+          </ul>
+        </div>
+
+        <section id="controlador">
+          <h2><span class="n">01</span>Quem somos</h2>
+          <p>O Ofertazz é uma plataforma colaborativa de preços de supermercados, desenvolvida e operada por:</p>
+          <p><strong>DANIEL MOTTA TECNOLOGIA LTDA</strong> (Avante Labs)<br>
+          Rua 4 de Outubro, 21 – Jardim Panorama<br>
+          Penápolis/SP – CEP 16308-556 – Brasil<br>
+          E-mail: <a href="mailto:contato@avantelabs.com.br">contato@avantelabs.com.br</a></p>
+          <p>Para os fins da LGPD, somos a <strong>controladora</strong> dos dados pessoais tratados no aplicativo Ofertazz. Esta política se aplica ao aplicativo para Android e iOS e aos serviços relacionados a ele.</p>
+        </section>
+
+        <section id="dados">
+          <h2><span class="n">02</span>Dados que coletamos</h2>
+
+          <h3>2.1 Dados que você nos fornece</h3>
+          <ul>
+            <li><strong>Cadastro:</strong> nome, apelido (nickname), e-mail, senha, CPF, número de celular, CEP, endereço, número, complemento, bairro, cidade e estado.</li>
+            <li><strong>Login com Google ou Apple:</strong> quando você escolhe essa opção, recebemos do provedor o identificador da sua conta, seu nome e seu e-mail. Não temos acesso à sua senha do Google ou da Apple.</li>
+            <li><strong>Perfil:</strong> foto de perfil (opcional) e alterações que você fizer nos seus dados.</li>
+            <li><strong>Conteúdo que você publica:</strong> ofertas (produto, preço, mercado e foto), confirmações, contestações e denúncias de ofertas.</li>
+            <li><strong>Uso pessoal do app:</strong> listas de compras, produtos favoritos e alertas de preço.</li>
+            <li><strong>Contato com a gente:</strong> informações que você enviar ao falar com o suporte.</li>
+          </ul>
+          <p>A senha nunca é armazenada em texto: guardamos apenas uma representação criptográfica irreversível (hash).</p>
+
+          <h3>2.2 Dados coletados com a sua permissão</h3>
+          <ul>
+            <li><strong>Localização:</strong> usada para mostrar mercados e ofertas próximos. Ao publicar uma oferta, a localização daquele momento pode ser registrada para verificar se a publicação é coerente com o mercado informado. Essa localização <strong>não é exibida a outros usuários</strong>.</li>
+            <li><strong>Câmera e galeria de fotos:</strong> usadas apenas quando você fotografa uma oferta, lê um código de barras ou escolhe uma foto de perfil.</li>
+            <li><strong>Notificações:</strong> se você permitir, guardamos um identificador do dispositivo (token de notificação) para enviar alertas de preço e avisos sobre suas publicações.</li>
+          </ul>
+
+          <h3>2.3 Dados coletados automaticamente</h3>
+          <ul>
+            <li><strong>Dados de uso:</strong> telas acessadas e ações realizadas no app (por exemplo, buscas, ofertas visualizadas e listas criadas), usando identificadores técnicos. Não enviamos nome, e-mail, CPF ou telefone para as ferramentas de análise.</li>
+            <li><strong>Relatórios de falhas:</strong> informações técnicas sobre erros do app, como modelo do aparelho, versão do sistema operacional e versão do app.</li>
+            <li><strong>Registros de acesso e segurança:</strong> endereço IP, data e hora de acesso e informações do dispositivo associadas à sua sessão.</li>
+          </ul>
+        </section>
+
+        <section id="finalidades">
+          <h2><span class="n">03</span>Como usamos os dados</h2>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>Finalidade</th><th>Base legal (LGPD)</th></tr></thead>
+              <tbody>
+                <tr><td>Criar e manter sua conta, autenticar seu acesso e prestar o serviço</td><td>Execução de contrato (art. 7º, V)</td></tr>
+                <tr><td>Exibir ofertas, comparar preços, gerenciar listas, favoritos e alertas</td><td>Execução de contrato (art. 7º, V)</td></tr>
+                <tr><td>Garantir uma conta por pessoa e prevenir fraudes, abusos e contas duplicadas (inclui o uso do CPF e do celular)</td><td>Legítimo interesse (art. 7º, IX) e prevenção à fraude (art. 11, II, "g")</td></tr>
+                <tr><td>Calcular reputação, XP e rankings e moderar conteúdo para manter a comunidade confiável</td><td>Execução de contrato e legítimo interesse</td></tr>
+                <tr><td>Mostrar mercados próximos e validar ofertas com base na localização</td><td>Consentimento, por meio da permissão do sistema (art. 7º, I)</td></tr>
+                <tr><td>Enviar notificações sobre alertas de preço e sobre suas publicações</td><td>Consentimento (art. 7º, I)</td></tr>
+                <tr><td>Medir o uso do app, corrigir falhas e melhorar o produto</td><td>Legítimo interesse (art. 7º, IX)</td></tr>
+                <tr><td>Guardar registros de acesso e responder a autoridades</td><td>Cumprimento de obrigação legal (art. 7º, II), incluindo o Marco Civil da Internet</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Não usamos seus dados para publicidade, não vendemos dados pessoais e não tomamos decisões com efeitos jurídicos sobre você de forma exclusivamente automatizada.</p>
+        </section>
+
+        <section id="publico">
+          <h2><span class="n">04</span>O que fica visível para outros usuários</h2>
+          <p>O Ofertazz é uma comunidade. Para dar contexto e confiança às ofertas, outros usuários podem ver:</p>
+          <ul>
+            <li>seu nome, apelido e foto de perfil;</li>
+            <li>seu nível, XP, posição nos rankings e estatísticas agregadas de contribuição;</li>
+            <li>as ofertas que você publicou (produto, preço, mercado, foto e data).</li>
+          </ul>
+          <div class="callout ok"><p><strong>Nunca são exibidos:</strong> e-mail, CPF, telefone, endereço, sua localização, tokens ou dados de sessão.</p></div>
+          <p>Evite incluir pessoas, placas de veículos ou outras informações pessoais nas fotos das ofertas.</p>
+        </section>
+
+        <section id="compartilhamento">
+          <h2><span class="n">05</span>Com quem compartilhamos</h2>
+          <p>Compartilhamos dados apenas com fornecedores que nos ajudam a operar o serviço, na medida necessária para cada finalidade, e sob obrigações de confidencialidade e segurança:</p>
+          <ul>
+            <li><strong>Provedores de hospedagem e infraestrutura em nuvem</strong>, onde ficam nossos servidores e banco de dados;</li>
+            <li><strong>Cloudflare</strong>, para armazenamento das fotos de ofertas e de perfil;</li>
+            <li><strong>Google (Firebase)</strong>, para análise de uso (Firebase Analytics), relatórios de falhas (Crashlytics) e configurações remotas do app;</li>
+            <li><strong>Google e Apple</strong>, quando você usa o login com essas contas;</li>
+            <li><strong>Expo e serviços de notificação do Google e da Apple</strong>, para entregar notificações no seu celular;</li>
+            <li><strong>ViaCEP</strong>, que recebe apenas o CEP digitado para preencher seu endereço automaticamente;</li>
+            <li><strong>Bases públicas de produtos</strong> (como o Open Food Facts), consultadas apenas com o código de barras do produto, sem dados pessoais;</li>
+            <li><strong>Provedor de envio de e-mails</strong>, para mensagens de verificação e segurança da conta.</li>
+          </ul>
+          <p>Também podemos compartilhar dados quando exigido por lei, ordem judicial ou requisição de autoridade competente, ou para proteger direitos, a segurança dos usuários e do Ofertazz. Em caso de reorganização societária, os dados poderão ser transferidos ao sucessor, que seguirá esta política.</p>
+        </section>
+
+        <section id="internacional">
+          <h2><span class="n">06</span>Transferência internacional</h2>
+          <p>Alguns fornecedores listados acima (como Google, Apple, Cloudflare e Expo) podem processar dados em servidores fora do Brasil, especialmente nos Estados Unidos. Nesses casos, adotamos as salvaguardas previstas no art. 33 da LGPD, como cláusulas contratuais e a escolha de fornecedores com padrões reconhecidos de proteção de dados.</p>
+        </section>
+
+        <section id="seguranca">
+          <h2><span class="n">07</span>Segurança</h2>
+          <p>Adotamos medidas técnicas e organizacionais para proteger seus dados, entre elas:</p>
+          <ul>
+            <li>comunicação criptografada (HTTPS/TLS) entre o app e nossos servidores;</li>
+            <li>senhas armazenadas com algoritmo de hash moderno e irreversível;</li>
+            <li>criptografia de dados sensíveis armazenados, como identificadores de dispositivo;</li>
+            <li>credenciais de sessão guardadas no armazenamento seguro do celular, com sessões de curta duração e renovação controlada;</li>
+            <li>controle de acesso por perfil e registro de auditoria das ações administrativas;</li>
+            <li>moderação de conteúdo e limites contra abuso.</li>
+          </ul>
+          <p>Nenhum sistema é totalmente imune a incidentes. Se ocorrer um incidente de segurança que possa causar risco ou dano relevante, comunicaremos você e a Autoridade Nacional de Proteção de Dados (ANPD), conforme a LGPD.</p>
+        </section>
+
+        <section id="retencao">
+          <h2><span class="n">08</span>Por quanto tempo guardamos</h2>
+          <ul>
+            <li><strong>Dados da conta:</strong> enquanto sua conta estiver ativa.</li>
+            <li><strong>Registros de acesso (IP, data e hora):</strong> pelo prazo mínimo de 6 meses, conforme o Marco Civil da Internet (Lei nº 12.965/2014).</li>
+            <li><strong>Registros de segurança, moderação e prevenção à fraude:</strong> pelo tempo necessário para essas finalidades e para o exercício de direitos em processos.</li>
+            <li><strong>Ofertas publicadas:</strong> podem permanecer na plataforma como parte do histórico de preços da comunidade, mesmo após a exclusão da conta, sem os seus dados de contato.</li>
+          </ul>
+        </section>
+
+        <section id="exclusao">
+          <h2><span class="n">09</span>Como excluir sua conta e seus dados</h2>
+          <div class="callout"><p>Passo a passo completo na página <a href="../excluir-conta/">Excluir conta do Ofertazz</a>.</p></div>
+          <h3>Pelo aplicativo</h3>
+          <p>Acesse <strong>Ajustes → Perfil → Editar perfil → Apagar conta</strong> e confirme.</p>
+          <h3>Sem o aplicativo</h3>
+          <p>Envie um e-mail para <a href="mailto:contato@avantelabs.com.br?subject=Exclus%C3%A3o%20de%20conta%20Ofertazz">contato@avantelabs.com.br</a> com o assunto <strong>"Exclusão de conta Ofertazz"</strong>, a partir do e-mail cadastrado na sua conta. Podemos pedir informações adicionais para confirmar sua identidade. Respondemos em até 15 dias.</p>
+          <h3>O que acontece após a exclusão</h3>
+          <ul>
+            <li>suas sessões são encerradas e o envio de notificações é desativado;</li>
+            <li>e-mail, telefone, CPF, apelido, foto de perfil, senha e vínculos com login do Google ou da Apple são removidos;</li>
+            <li>os dados que precisamos manter por obrigação legal ou para segurança e prevenção à fraude ficam guardados pelos prazos da seção 8 e depois são eliminados;</li>
+            <li>as ofertas que você publicou podem continuar disponíveis no histórico de preços, sem os seus dados de contato.</li>
+          </ul>
+        </section>
+
+        <section id="direitos">
+          <h2><span class="n">10</span>Seus direitos</h2>
+          <p>Conforme o art. 18 da LGPD, você pode solicitar a qualquer momento:</p>
+          <ul>
+            <li>confirmação de que tratamos seus dados e acesso a eles;</li>
+            <li>correção de dados incompletos, inexatos ou desatualizados (muitos podem ser alterados direto no app, em Editar perfil);</li>
+            <li>anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a LGPD;</li>
+            <li>portabilidade dos dados a outro fornecedor;</li>
+            <li>eliminação dos dados tratados com base no seu consentimento;</li>
+            <li>informação sobre com quem compartilhamos seus dados;</li>
+            <li>informação sobre a possibilidade de não fornecer consentimento e suas consequências;</li>
+            <li>revogação do consentimento, inclusive desativando as permissões de localização, câmera e notificações nas configurações do celular;</li>
+            <li>oposição a tratamentos baseados em legítimo interesse, quando aplicável.</li>
+          </ul>
+          <p>Para exercer seus direitos, escreva para <a href="mailto:contato@avantelabs.com.br">contato@avantelabs.com.br</a>. Você também pode apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD) em <a href="https://www.gov.br/anpd" rel="noopener" target="_blank">gov.br/anpd</a>.</p>
+        </section>
+
+        <section id="permissoes">
+          <h2><span class="n">11</span>Permissões do celular</h2>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>Permissão</th><th>Para que serve</th></tr></thead>
+              <tbody>
+                <tr><td>Localização</td><td>Mostrar mercados e ofertas perto de você e validar a coerência das ofertas publicadas. Opcional: o app funciona sem ela.</td></tr>
+                <tr><td>Câmera</td><td>Fotografar ofertas, ler códigos de barras e tirar foto de perfil.</td></tr>
+                <tr><td>Fotos e mídia</td><td>Escolher uma imagem da galeria para uma oferta ou para o perfil.</td></tr>
+                <tr><td>Notificações</td><td>Avisar sobre alertas de preço e sobre suas publicações.</td></tr>
+                <tr><td>Internet</td><td>Comunicação com os servidores do Ofertazz.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Você pode conceder ou revogar essas permissões a qualquer momento nas configurações do seu celular.</p>
+        </section>
+
+        <section id="menores">
+          <h2><span class="n">12</span>Menores de idade</h2>
+          <p>O Ofertazz é destinado a pessoas com 18 anos ou mais. Não coletamos intencionalmente dados de crianças e adolescentes. Se você souber que um menor de idade criou uma conta, entre em contato para que possamos removê-la.</p>
+        </section>
+
+        <section id="alteracoes">
+          <h2><span class="n">13</span>Alterações nesta política</h2>
+          <p>Podemos atualizar esta política para refletir mudanças no app, na lei ou nas nossas práticas. A data da última atualização fica sempre no topo desta página. Em mudanças relevantes, avisaremos pelo aplicativo ou por e-mail antes de elas entrarem em vigor.</p>
+        </section>
+
+        <section id="contato">
+          <h2><span class="n">14</span>Contato e Encarregado de Dados</h2>
+          <p>Para dúvidas, solicitações ou reclamações sobre privacidade e proteção de dados, fale com o nosso Encarregado pelo Tratamento de Dados Pessoais (DPO):</p>
+          <div class="callout">
+            <p><strong>Encarregado:</strong> Daniel Motta<br>
+            <strong>E-mail:</strong> <a href="mailto:contato@avantelabs.com.br">contato@avantelabs.com.br</a><br>
+            <strong>Empresa:</strong> DANIEL MOTTA TECNOLOGIA LTDA – Penápolis/SP</p>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="wordmark" href="../">oferta<span>zz</span><b>.</b></a>
+      <span>Economize melhor. Juntos.</span>
+      <a href="../excluir-conta/">Excluir conta</a>
+      <span>© 2026 Ofertazz · DANIEL MOTTA TECNOLOGIA LTDA</span>
+    </div>
+  </footer>
+</body>
+</html>
