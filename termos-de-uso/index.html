@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#245bff">
+  <meta name="description" content="Termos de Uso do aplicativo Ofertazz: regras da comunidade, conteúdo publicado, moderação e responsabilidades.">
+  <title>Termos de Uso | Ofertazz</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--blue:#245bff;--blue-soft:#eef3ff;--ink:#12221e;--muted:#5d6b66;--green:#b6f7ce;--green-ink:#17894f;--line:#dde5e0;--paper:#f5f8f5;--font:'Manrope',Arial,sans-serif}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:96px}
+    body{margin:0;color:var(--ink);font:16px/1.75 var(--font);background:#fff}
+    a{color:var(--blue)}
+    a:focus-visible{outline:3px solid #ffb647;outline-offset:4px}
+    .wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+    .header{position:sticky;top:0;z-index:10;background:#ffffffee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+    .header .wrap{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .wordmark{font-size:28px;font-weight:800;line-height:1;color:var(--ink);text-decoration:none}
+    .wordmark span,.wordmark b{color:var(--blue)}
+    .back{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--ink);text-decoration:none;padding:10px 16px;border:1px solid var(--line);border-radius:6px;transition:border-color .2s,color .2s}
+    .back:hover{border-color:var(--blue);color:var(--blue)}
+    .hero{background:var(--blue);color:#fff;padding:72px 0 64px}
+    .eyebrow{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#bdceff;margin:0 0 16px}
+    .hero h1{font-size:clamp(36px,6vw,56px);line-height:1.1;font-weight:800;margin:0 0 20px}
+    .hero p{max-width:680px;color:#e3eaff;margin:0}
+    .meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .chip{font-size:12px;font-weight:700;background:#ffffff1f;border:1px solid #ffffff33;padding:6px 12px;border-radius:999px}
+    .layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:64px;padding:56px 0 88px}
+    .toc{position:sticky;top:100px;align-self:start;font-size:13px}
+    .toc strong{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+    .toc ol{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+    .toc a{display:block;padding:6px 0 6px 16px;margin-left:-2px;border-left:2px solid transparent;color:var(--muted);text-decoration:none;font-weight:600}
+    .toc a:hover{color:var(--blue);border-left-color:var(--blue)}
+    article{max-width:760px}
+    section{padding-bottom:36px;margin-bottom:36px;border-bottom:1px solid var(--line)}
+    section:last-child{border-bottom:0}
+    h2{font-size:24px;line-height:1.3;font-weight:800;margin:0 0 16px;display:flex;gap:12px;align-items:baseline}
+    h2 .n{font-size:13px;color:var(--blue);font-weight:800;min-width:26px}
+    h3{font-size:17px;margin:24px 0 8px}
+    p,li{color:#2c3a36}
+    ul{padding-left:20px}
+    li{margin-bottom:6px}
+    .summary{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:24px 28px;margin-bottom:40px}
+    .summary h2{font-size:18px;margin-bottom:12px}
+    .summary ul{margin:0}
+    .callout{background:var(--blue-soft);border-left:4px solid var(--blue);border-radius:6px;padding:16px 20px;margin:20px 0}
+    .callout p{margin:0}
+    .ok{background:#ecfaf2;border-left-color:var(--green-ink)}
+    table{width:100%;border-collapse:collapse;font-size:14px;margin:16px 0}
+    th,td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--line)}
+    th{background:var(--paper);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+    td:first-child{font-weight:700;width:34%}
+    .table-scroll{overflow-x:auto}
+    footer{border-top:1px solid var(--line);padding:32px 0;font-size:13px;color:var(--muted)}
+    footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+    footer .wordmark{font-size:22px}
+    @media (max-width:900px){.layout{grid-template-columns:1fr;gap:32px}.toc{position:static}.hero{padding:52px 0 44px}}
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    @media print{.header,.toc,.back{display:none}.hero{background:none;color:var(--ink);padding:0}.hero p,.eyebrow{color:var(--muted)}.chip{border-color:var(--line)}.layout{display:block}}
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="wrap">
+      <a class="wordmark" href="../" aria-label="Ofertazz, página inicial">oferta<span>zz</span><b aria-hidden="true">.</b></a>
+      <a class="back" href="../">&larr; Voltar ao site</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Regras claras para uma comunidade confiável</p>
+        <h1>Termos de Uso</h1>
+        <p>Estas são as regras para usar o Ofertazz: o que você pode esperar de nós, o que esperamos de você e como mantemos a comunidade segura e as informações confiáveis.</p>
+        <div class="meta">
+          <span class="chip">Última atualização: 5 de novembro de 2026</span>
+          <span class="chip">Versão 1.0</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap layout">
+      <nav class="toc" aria-label="Índice">
+        <strong>Nesta página</strong>
+        <ol>
+          <li><a href="#aceitacao">1. Aceitação dos termos</a></li>
+          <li><a href="#servico">2. O que é o Ofertazz</a></li>
+          <li><a href="#conta">3. Cadastro e conta</a></li>
+          <li><a href="#regras">4. Regras da comunidade</a></li>
+          <li><a href="#conteudo">5. Conteúdo publicado por você</a></li>
+          <li><a href="#moderacao">6. Moderação e sanções</a></li>
+          <li><a href="#xp">7. XP, reputação e rankings</a></li>
+          <li><a href="#precos">8. Preços e informações</a></li>
+          <li><a href="#propriedade">9. Propriedade intelectual</a></li>
+          <li><a href="#disponibilidade">10. Disponibilidade do serviço</a></li>
+          <li><a href="#responsabilidade">11. Limitação de responsabilidade</a></li>
+          <li><a href="#encerramento">12. Encerramento da conta</a></li>
+          <li><a href="#privacidade">13. Privacidade</a></li>
+          <li><a href="#alteracoes">14. Alterações destes termos</a></li>
+          <li><a href="#lei">15. Lei aplicável e foro</a></li>
+          <li><a href="#contato">16. Contato</a></li>
+        </ol>
+      </nav>
+
+      <article>
+        <div class="summary">
+          <h2>Resumo</h2>
+          <ul>
+            <li>O Ofertazz é gratuito, para maiores de 18 anos, com uma conta por pessoa.</li>
+            <li>Publique apenas preços reais que você viu no mercado.</li>
+            <li>Os preços são informativos: o que vale é o preço do mercado na hora da compra.</li>
+            <li>Conteúdo falso, ofensivo ou que exponha pessoas pode ser removido, e contas podem ser suspensas.</li>
+            <li>XP e rankings não valem dinheiro.</li>
+          </ul>
+        </div>
+
+        <section id="aceitacao">
+          <h2><span class="n">01</span>Aceitação dos termos</h2>
+<p>Estes Termos de Uso regulam o uso do aplicativo <strong>Ofertazz</strong>, desenvolvido e operado por <strong>DANIEL MOTTA TECNOLOGIA LTDA</strong> (Avante Labs), com sede na Rua 4 de Outubro, 21 – Jardim Panorama, Penápolis/SP, CEP 16308-556.</p>
+<p>Ao criar uma conta ou usar o Ofertazz, você declara que leu, entendeu e concorda com estes Termos e com a nossa <a href="../politica-de-privacidade/">Política de Privacidade</a>. Se não concordar, não use o aplicativo.</p>
+        </section>
+
+        <section id="servico">
+          <h2><span class="n">02</span>O que é o Ofertazz</h2>
+<p>O Ofertazz é uma plataforma colaborativa em que os usuários descobrem, publicam, comparam e validam preços de produtos em supermercados.</p>
+<ul>
+<li>O Ofertazz <strong>não vende produtos</strong> e não intermedeia compras.</li>
+<li>O Ofertazz <strong>não é afiliado</strong> aos supermercados exibidos no app, salvo quando informado expressamente.</li>
+<li>O uso do aplicativo é <strong>gratuito</strong>. Se no futuro houver recursos pagos, eles terão condições próprias, informadas antes da contratação.</li>
+</ul>
+        </section>
+
+        <section id="conta">
+          <h2><span class="n">03</span>Cadastro e conta</h2>
+<ul>
+<li>O Ofertazz é destinado a pessoas com <strong>18 anos ou mais</strong>.</li>
+<li>Você deve informar dados verdadeiros e mantê-los atualizados.</li>
+<li>É permitida <strong>uma conta por pessoa</strong>. Contas duplicadas, falsas ou criadas para burlar sanções podem ser encerradas.</li>
+<li>Você é responsável por manter sua senha em sigilo e por toda atividade realizada na sua conta. Avise-nos imediatamente em caso de uso não autorizado.</li>
+<li>A conta é pessoal e intransferível.</li>
+</ul>
+        </section>
+
+        <section id="regras">
+          <h2><span class="n">04</span>Regras da comunidade</h2>
+<p>O Ofertazz só funciona se as informações forem confiáveis. Ao usar o app, você se compromete a:</p>
+<h3>Ao publicar ofertas</h3>
+<ul>
+<li>publicar apenas preços que você viu no mercado;</li>
+<li>informar corretamente mercado, produto, quantidade e preço;</li>
+<li>não cadastrar oferta inventada, vencida ou de outro local;</li>
+<li>não alterar códigos de barras (EAN) para enganar o cadastro de produtos;</li>
+<li>usar fotos que ajudem a reconhecer o produto ou a oferta.</li>
+</ul>
+<h3>Ao confirmar, contestar e denunciar</h3>
+<ul>
+<li>confirmar somente ofertas que você viu de verdade (não é possível confirmar a própria oferta);</li>
+<li>contestar quando preço, produto, foto ou mercado estiverem errados;</li>
+<li>denunciar fraude, spam, conteúdo ofensivo, imagem imprópria ou atentado ao pudor;</li>
+<li>não usar denúncias ou contestações falsas, repetidas ou de má-fé.</li>
+</ul>
+<h3>Respeito e privacidade</h3>
+<ul>
+<li>não publicar CPF, telefone, endereço residencial ou dados sensíveis de ninguém;</li>
+<li>não expor funcionários, clientes ou outros usuários em fotos ou textos;</li>
+<li>não publicar conteúdo ilegal, ofensivo, discriminatório, sexual ou violento;</li>
+<li>não usar robôs, scripts ou meios automatizados para publicar, confirmar ou coletar dados do app;</li>
+<li>não tentar acessar áreas restritas, contornar medidas de segurança ou prejudicar o funcionamento do serviço.</li>
+</ul>
+        </section>
+
+        <section id="conteudo">
+          <h2><span class="n">05</span>Conteúdo publicado por você</h2>
+<p>Você é responsável pelas ofertas, fotos, confirmações, contestações e denúncias que publicar, e declara ter o direito de compartilhá-las.</p>
+<p>Ao publicar conteúdo no Ofertazz, você nos concede uma licença <strong>gratuita, não exclusiva, mundial e por prazo indeterminado</strong> para armazenar, exibir, reproduzir e organizar esse conteúdo no aplicativo e no histórico de preços da comunidade, inclusive após a exclusão da sua conta, sem os seus dados de contato.</p>
+<p>Essa licença serve apenas para operar, divulgar e melhorar o Ofertazz. Você continua sendo titular dos direitos sobre as fotos que tirar.</p>
+        </section>
+
+        <section id="moderacao">
+          <h2><span class="n">06</span>Moderação e sanções</h2>
+<p>Para manter a comunidade segura e confiável, nossa equipe pode analisar conteúdos denunciados e, a seu critério e de forma proporcional:</p>
+<ul>
+<li>ocultar fotos ou remover ofertas que violem estes Termos;</li>
+<li>aplicar advertências e reduzir o índice de confiança da conta;</li>
+<li>suspender a conta por prazo determinado ou indeterminado;</li>
+<li>encerrar contas reincidentes ou envolvidas em violações graves e adotar medidas adicionais de segurança.</li>
+</ul>
+<p>Quando uma medida for aplicada, você será informado no aplicativo. Se discordar, entre em contato pelo e-mail <a href="mailto:contato@avantelabs.com.br">contato@avantelabs.com.br</a>.</p>
+        </section>
+
+        <section id="xp">
+          <h2><span class="n">07</span>XP, reputação e rankings</h2>
+<ul>
+<li>XP, níveis, índice de confiança e rankings servem para reconhecer contribuições e dar contexto às ofertas.</li>
+<li>Eles <strong>não têm valor monetário</strong>, não podem ser trocados por dinheiro, produtos ou serviços e não podem ser transferidos.</li>
+<li>Podemos ajustar as regras de pontuação e corrigir pontos obtidos por erro, fraude ou violação destes Termos.</li>
+</ul>
+        </section>
+
+        <section id="precos">
+          <h2><span class="n">08</span>Preços e informações</h2>
+<div class="callout"><p><strong>Importante:</strong> os preços no Ofertazz são informados pela comunidade e têm caráter informativo. O preço válido é sempre o praticado pelo supermercado no momento da compra.</p></div>
+<p>Usamos confirmações, contestações, reputação e moderação para melhorar a qualidade das informações, mas não garantimos que todo preço, estoque, condição ou promoção esteja correto, atualizado ou disponível. Confira as informações no mercado antes de comprar.</p>
+<p>As simulações e comparações de economia exibidas no app são estimativas e não representam promessa de resultado.</p>
+        </section>
+
+        <section id="propriedade">
+          <h2><span class="n">09</span>Propriedade intelectual</h2>
+<p>A marca Ofertazz, o personagem Jamir, o aplicativo, seu design, textos, código e demais elementos pertencem à DANIEL MOTTA TECNOLOGIA LTDA ou a seus licenciantes e são protegidos por lei. É proibido copiar, modificar, distribuir ou usar esses elementos sem autorização prévia por escrito.</p>
+<p>Marcas e nomes de supermercados e produtos exibidos no app pertencem aos respectivos titulares e são usados apenas para identificação.</p>
+        </section>
+
+        <section id="disponibilidade">
+          <h2><span class="n">10</span>Disponibilidade do serviço</h2>
+<p>Trabalhamos para manter o Ofertazz disponível e funcionando bem, mas o serviço pode passar por interrupções, manutenções, falhas técnicas ou mudanças. Podemos alterar, suspender ou encerrar funcionalidades, avisando com antecedência razoável quando a mudança for relevante.</p>
+        </section>
+
+        <section id="responsabilidade">
+          <h2><span class="n">11</span>Limitação de responsabilidade</h2>
+<p>Na máxima extensão permitida pela legislação, incluindo o Código de Defesa do Consumidor, o Ofertazz não se responsabiliza por:</p>
+<ul>
+<li>divergências entre o preço exibido no app e o praticado pelo supermercado;</li>
+<li>decisões de compra tomadas com base nas informações da comunidade;</li>
+<li>conteúdo publicado por usuários, observado o dever de removê-lo quando notificado e cabível;</li>
+<li>indisponibilidades causadas por terceiros, falhas de conexão ou casos de força maior.</li>
+</ul>
+<p>Nada nestes Termos exclui direitos que a lei garante a você como consumidor.</p>
+        </section>
+
+        <section id="encerramento">
+          <h2><span class="n">12</span>Encerramento da conta</h2>
+<p>Você pode excluir sua conta a qualquer momento, pelo app ou por e-mail. Veja o passo a passo na página <a href="../excluir-conta/">Excluir conta do Ofertazz</a>.</p>
+<p>Podemos encerrar ou suspender contas que violem estes Termos, conforme a seção de moderação e sanções.</p>
+        </section>
+
+        <section id="privacidade">
+          <h2><span class="n">13</span>Privacidade</h2>
+<p>O tratamento dos seus dados pessoais é descrito na <a href="../politica-de-privacidade/">Política de Privacidade</a>, que faz parte destes Termos.</p>
+        </section>
+
+        <section id="alteracoes">
+          <h2><span class="n">14</span>Alterações destes termos</h2>
+<p>Podemos atualizar estes Termos para refletir mudanças no aplicativo, na lei ou nas nossas práticas. A data da última atualização fica no topo desta página. Em mudanças relevantes, avisaremos pelo aplicativo ou por e-mail antes de elas entrarem em vigor. Se você continuar usando o Ofertazz depois disso, estará concordando com a nova versão.</p>
+        </section>
+
+        <section id="lei">
+          <h2><span class="n">15</span>Lei aplicável e foro</h2>
+<p>Estes Termos são regidos pelas leis da República Federativa do Brasil. Fica eleito o foro do domicílio do usuário consumidor, conforme o Código de Defesa do Consumidor, para resolver eventuais controvérsias.</p>
+        </section>
+
+        <section id="contato">
+          <h2><span class="n">16</span>Contato</h2>
+<div class="callout"><p><strong>DANIEL MOTTA TECNOLOGIA LTDA</strong> (Avante Labs)<br>
+Rua 4 de Outubro, 21 – Jardim Panorama – Penápolis/SP – CEP 16308-556<br>
+E-mail: <a href="mailto:contato@avantelabs.com.br">contato@avantelabs.com.br</a></p></div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="wordmark" href="../">oferta<span>zz</span><b>.</b></a>
+      <a href="../politica-de-privacidade/">Política de Privacidade</a>
+      <a href="../excluir-conta/">Excluir conta</a>
+      <span>© 2026 Ofertazz · DANIEL MOTTA TECNOLOGIA LTDA</span>
+    </div>
+  </footer>
+</body>
+</html>
