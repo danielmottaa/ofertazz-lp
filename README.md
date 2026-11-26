@@ -12,12 +12,12 @@ Site estatico em portugues, sem instalacao ou build. Abra `index.html` no navega
 
 ## Publicar
 
-Hospede esta pasta em qualquer hospedagem estatica com HTTPS. Nao ha backend, formulario, coleta de dados ou cadastro de interessados. Os links das lojas nao foram inventados: adicione-os quando houver publicacao oficial. A acao de compartilhar funciona com a URL publicada; em arquivo local, informa que o site precisa ser publicado.
+Hospede esta pasta em qualquer hospedagem estatica com HTTPS. Nao ha backend, formulario, coleta de dados ou cadastro de interessados. Os botoes de download apontam para a Google Play (com.ofertazz.mobile) e a App Store (id6835458318); no celular, uma barra fixa destaca a loja do aparelho. A acao de compartilhar funciona com a URL publicada; em arquivo local, informa que o site precisa ser publicado.
 
 ## Assets
 
 - Foto de supermercado: Unsplash, https://images.unsplash.com/photo-1542838132-92c53300491e.
-- Personagem Jamir: assets do projeto Ofertazz.
+- Personagem Jamir: assets do projeto Ofertazz (tambem usado no favicon, recortado do icone do app).
 - Icones Lucide 0.468.0, licenca ISC, distribuicao local em `assets/lucide.js`.
 - Fonte Manrope via Google Fonts; fontes de sistema sao usadas sem conexao.
 - Produtos e precos da demonstracao sao exemplos, nao ofertas reais.

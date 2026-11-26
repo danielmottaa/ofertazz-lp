@@ -6,3 +6,99 @@
 @media(max-width:760px){.wrap{width:calc(100% - 40px)}.section{padding-block:68px}.header{height:72px;padding-inline:20px}.wordmark{font-size:28px}.header-cta{margin-left:auto;margin-right:10px}.header .small{font-size:10px;min-height:38px;padding:8px 12px;gap:10px}.header .small svg{width:16px}.menu-toggle{display:grid;place-items:center}.header nav{display:none;position:absolute;left:0;right:0;top:72px;background:#fff;border-bottom:1px solid var(--line);padding:22px;gap:20px;flex-direction:column}.header nav.open{display:flex}.hero{height:calc(84svh - 72px);min-height:530px;max-height:none}.hero-photo{object-position:65% center}.hero-shade{background:linear-gradient(90deg,#082317d9,#0823178a)}.hero h1{font-size:76px;margin-bottom:18px}.hero-headline{font-size:23px}.hero-copy{font-size:13px;max-width:330px}.hero .eyebrow{font-size:9px}.hero-stamp{display:none}.hero-footnote{font-size:10px}.hero-content{padding-bottom:15px}.hero .button{font-size:12px;min-height:50px}.scroll-cue{left:auto;right:20px;bottom:24px;width:34px;height:34px}.ticker-track{padding:18px 0;font-size:10px;gap:28px}h2{font-size:34px;margin-bottom:20px}.section-heading>p:last-child{font-size:14px}.steps{grid-template-columns:1fr;gap:28px;margin-top:35px}.step{display:grid;grid-template-columns:50px 1fr;column-gap:18px}.step-number{grid-column:1/-1;font-size:9px}.step-icon{grid-row:2/4;margin:20px 0 0;width:44px;height:44px}.step h3{margin:20px 0 10px;max-width:none;font-size:18px}.step p{grid-column:2;max-width:none;margin-bottom:0;font-size:12px}.app-layout{grid-template-columns:1fr;gap:50px}.app-copy h2{font-size:42px}.app-copy h2 br:nth-child(2){display:none}.app-copy>p:not(.eyebrow){font-size:13px}.feature-tabs button{padding-block:15px}.app-stage{padding-top:10px;padding-bottom:5px}.phone{transform:rotate(3deg);width:296px;height:572px}.floating-label{left:0;bottom:90px;padding:11px 13px;font-size:10px}.stage-label{font-size:8px}.economy-top{display:block}.economy-top>p{max-width:none;font-size:13px;margin-bottom:0}.calculator{grid-template-columns:1fr;margin-top:28px}.calculator-input{padding:28px 0}.calculator-result{padding:30px 22px}.annual-amount{font-size:54px}.economy-bottom{gap:12px}.economy-bottom p{font-size:12px}.mini-sparkline{width:95px}.community-grid{grid-template-columns:1fr;gap:30px}.community h2{font-size:33px}.community-copy>p:not(.eyebrow){font-size:13px}.game-scene{gap:25px;max-width:410px;margin:auto}.game-scene>img{width:100px;height:305px}.game-info h3{font-size:22px}.game-info li{font-size:10px}.trust-band,.faq{grid-template-columns:1fr;gap:26px}.trust-band h2,.faq h2{font-size:32px}.trust-points{gap:20px}.faq{padding-top:55px}.faq summary{font-size:12px}.closing{padding:65px 0 105px}.closing h2{font-size:34px}.closing .eyebrow{font-size:8px}.closing p:not(.eyebrow){font-size:12px}.closing-word{font-size:92px;bottom:-22px}.closing .button{font-size:12px}.pilot{font-size:8px}footer{flex-wrap:wrap;gap:18px;padding-block:30px}footer p{margin-left:auto}footer>a:not(.wordmark){margin-left:0}footer>span{margin-left:auto}.eyebrow{font-size:9px;margin-bottom:18px}}
 @media(max-width:360px){.hero h1{font-size:65px}.hero-headline{font-size:21px}.hero{min-height:535px}.header .small{font-size:9px;padding:8px}.header-cta{margin-right:2px}.phone{width:275px}.floating-label{left:-5px}.annual-amount{font-size:45px}.game-scene{gap:14px}.game-info h3{font-size:20px}.game-scene>img{width:85px}.closing h2{font-size:29px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js-motion .reveal{opacity:1;transform:none}.mini-sparkline svg{stroke-dashoffset:0}.level-track div{transform:scaleX(1)}}
+
+/* ===== Download: botões das lojas, seção #baixar e barra fixa no celular ===== */
+.store-buttons{display:flex;flex-wrap:wrap;gap:12px;margin:6px 0 4px}
+.store-buttons.center{justify-content:center;margin:10px 0 18px}
+.store-btn{position:relative;isolation:isolate;display:inline-flex;align-items:center;gap:12px;min-height:60px;padding:10px 22px 10px 16px;border-radius:16px;color:#fff;background:#0a1220;border:1px solid transparent;
+ background:linear-gradient(#0a1220,#0a1220) padding-box,linear-gradient(120deg,#55f0ad,#32bff5 55%,#245bff) border-box;
+ box-shadow:0 10px 30px rgba(36,91,255,.28),0 0 0 0 rgba(85,240,173,0);transition:transform .25s,box-shadow .25s}
+.store-btn::after{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.14) 50%,transparent 70%);background-size:250% 100%;background-position:120% 0;transition:background-position .7s}
+.store-btn:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(36,91,255,.4),0 0 24px rgba(85,240,173,.35)}
+.store-btn:hover::after{background-position:-20% 0}
+.store-btn .store-logo{width:28px;height:28px;flex-shrink:0}
+.store-btn span{display:flex;flex-direction:column;line-height:1.1;text-align:left}
+.store-btn small{font-size:11px;font-weight:600;color:#b9c7dd;letter-spacing:.2px}
+.store-btn strong{font-size:19px;font-weight:800;letter-spacing:-.3px}
+.store-buttons.large .store-btn{min-height:68px;padding:12px 26px 12px 18px;border-radius:18px}
+.store-buttons.large .store-logo{width:32px;height:32px}
+.store-buttons.large strong{font-size:22px}
+.glow-cta{background:linear-gradient(120deg,#55f0ad,#32bff5);color:#06121f;box-shadow:0 6px 22px rgba(50,191,245,.35)}
+.glow-cta:hover{box-shadow:0 10px 30px rgba(85,240,173,.5)}
+.inline-link{color:var(--blue);font-weight:750;text-decoration:underline;text-underline-offset:3px}
+
+.download{padding:40px 0 112px}
+.download-card{position:relative;isolation:isolate;overflow:hidden;border-radius:32px;color:#fff;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;padding:72px 72px 0;
+ background:radial-gradient(700px 480px at 80% 40%,#0f4a5c 0%,transparent 70%),radial-gradient(600px 400px at 0% 100%,#123a6b 0%,transparent 70%),linear-gradient(135deg,#06121f,#0a1c2e 55%,#071522)}
+.download-grid{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(102,230,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(102,230,255,.06) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(70% 70% at 70% 50%,#000 20%,transparent 80%);mask-image:radial-gradient(70% 70% at 70% 50%,#000 20%,transparent 80%)}
+.download-orb{position:absolute;z-index:-1;border-radius:50%;filter:blur(40px);opacity:.55}
+.download-orb.one{width:340px;height:340px;right:6%;top:10%;background:#32bff5;animation:orb 9s ease-in-out infinite}
+.download-orb.two{width:260px;height:260px;right:26%;bottom:-80px;background:#55f0ad;opacity:.35;animation:orb 11s ease-in-out infinite reverse}
+.download-copy{padding-bottom:72px}
+.download .eyebrow{color:#8ff3d0}
+.download h2{font-size:56px;line-height:1.08;letter-spacing:-1.5px;margin:0 0 18px;font-weight:800}
+.gradient-text{background:linear-gradient(90deg,#55f0ad,#32bff5);-webkit-background-clip:text;background-clip:text;color:transparent}
+.download-copy>p:not(.eyebrow){font-size:17px;color:#c9d8e8;max-width:460px;margin:0 0 30px;line-height:1.7}
+.download-perks{list-style:none;padding:0;margin:26px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.download-perks li{display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);font-size:13px;font-weight:650;color:#dbe8f5}
+.download-perks svg{width:16px;height:16px;color:#55f0ad}
+.status-dot.pulse{box-shadow:0 0 0 0 rgba(121,242,172,.7);animation:pulse 2s infinite}
+.download-visual{position:relative;align-self:end;height:460px;display:flex;justify-content:center;align-items:flex-end}
+.download-visual img{position:relative;z-index:2;height:440px;width:auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.5));animation:float 6s ease-in-out infinite}
+.ring{position:absolute;left:50%;bottom:120px;border-radius:50%;border:1px solid rgba(102,230,255,.25);transform:translateX(-50%)}
+.ring.r1{width:240px;height:240px}.ring.r2{width:360px;height:360px;border-color:rgba(102,230,255,.14)}.ring.r3{width:480px;height:480px;border-color:rgba(102,230,255,.07)}
+.float-chip{position:absolute;z-index:3;display:flex;align-items:center;gap:7px;padding:9px 14px;border-radius:14px;font-size:13px;font-weight:700;color:#fff;background:rgba(10,24,40,.72);border:1px solid rgba(102,230,255,.3);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(0,0,0,.35);animation:float 5s ease-in-out infinite}
+.float-chip b{color:#06121f;background:linear-gradient(90deg,#55f0ad,#32bff5);padding:2px 7px;border-radius:8px}
+.float-chip svg{width:16px;height:16px;color:#55f0ad}
+.float-chip.c1{left:2%;top:90px}.float-chip.c2{right:0;top:180px;animation-delay:-1.5s}.float-chip.c3{left:10%;bottom:110px;animation-delay:-3s}
+@keyframes orb{0%,100%{transform:translate(0,0)}50%{transform:translate(-30px,20px)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(121,242,172,.7)}70%{box-shadow:0 0 0 10px rgba(121,242,172,0)}100%{box-shadow:0 0 0 0 rgba(121,242,172,0)}}
+
+.download-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:none;align-items:center;gap:12px;padding:10px 10px 10px 12px;border-radius:20px;color:#fff;
+ background:rgba(8,18,32,.92);border:1px solid rgba(102,230,255,.3);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 14px 40px rgba(0,0,0,.4);
+ transform:translateY(140%);transition:transform .35s ease}
+.download-bar.show{transform:translateY(0)}
+.download-bar img{width:40px;height:40px;border-radius:10px}
+.download-bar>span{display:flex;flex-direction:column;line-height:1.2;flex:1;min-width:0}
+.download-bar strong{font-size:14px}.download-bar small{font-size:11px;color:#b9c7dd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar-btn{display:inline-flex;align-items:center;gap:6px;padding:10px 14px;border-radius:12px;font-size:13px;font-weight:800;color:#06121f;background:linear-gradient(120deg,#55f0ad,#32bff5)}
+.bar-btn .store-logo{width:16px;height:16px}
+.bar-btn[data-store="ios"] .store-logo{color:#06121f}
+body.os-ios .bar-btn[data-store="android"],body.os-android .bar-btn[data-store="ios"]{display:none}
+body.os-ios .store-buttons .store-btn[data-store="ios"],body.os-android .store-buttons .store-btn[data-store="android"]{order:-1}
+
+@media(max-width:1050px){
+ .download-card{grid-template-columns:1fr;padding:56px 40px 0;text-align:center}
+ .download-copy{padding-bottom:0}
+ .download .eyebrow{justify-content:center}
+ .download-copy>p:not(.eyebrow){margin-inline:auto}
+ .download .store-buttons,.download-perks{justify-content:center}
+ .download-visual{height:380px}
+ .download-visual img{height:360px}
+}
+@media(max-width:760px){
+ .store-btn{min-height:54px;padding:9px 16px 9px 12px;border-radius:14px;gap:10px}
+ .store-btn .store-logo{width:24px;height:24px}
+ .store-btn strong{font-size:16px}.store-btn small{font-size:10px}
+ .hero .store-buttons{gap:10px}
+ .download{padding:24px 0 80px}
+ .download-card{padding:44px 20px 0;border-radius:24px}
+ .download h2{font-size:36px;letter-spacing:-1px}
+ .download-copy>p:not(.eyebrow){font-size:15px}
+ .store-buttons.large{flex-direction:column;align-items:stretch;max-width:320px;margin-inline:auto}
+ .store-buttons.large .store-btn{justify-content:center}
+ .download-perks li{font-size:12px;padding:7px 12px}
+ .download-visual{height:320px}
+ .download-visual img{height:300px}
+ .ring.r1{width:180px;height:180px}.ring.r2{width:270px;height:270px}.ring.r3{width:360px;height:360px}.ring{bottom:90px}
+ .float-chip{font-size:11px;padding:7px 10px}
+ .float-chip.c1{left:0;top:40px}.float-chip.c2{right:0;top:130px}.float-chip.c3{left:2%;bottom:70px}
+ .download-bar{display:flex}
+ footer{padding-bottom:90px}
+}
+@media(max-width:380px){
+ .hero .store-buttons{flex-direction:column;align-items:flex-start}
+ .download h2{font-size:31px}
+}
+@media(prefers-reduced-motion:reduce){.download-orb,.download-visual img,.float-chip,.status-dot.pulse{animation:none}.store-btn::after{transition:none}}
+@media(max-width:420px){body:not(.os-ios):not(.os-android) .download-bar>span{display:none}body:not(.os-ios):not(.os-android) .download-bar{justify-content:flex-end}body:not(.os-ios):not(.os-android) .bar-btn{flex:1;justify-content:center}}
